@@ -9,7 +9,7 @@ Lớp: 58KTPM
 # PHẦN A: ĐĂNG KÝ TÊN MIỀN & CLOUDFLARE
 
 ### 1. Đăng ký tên miền tại Mắt Bão
-- Tên miền đã chọn: `yourdomain.id.vn`
+- Tên miền 
 - Trạng thái: Đã xác thực eKYC.
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c749e343-0565-417d-a87f-83cbe3a24119" />
 
