@@ -9,7 +9,7 @@ Lớp: 58KTPM
 # PHẦN A: ĐĂNG KÝ TÊN MIỀN & CLOUDFLARE
 
 ### 1. Đăng ký tên miền tại Mắt Bão
-- Tên miền 
+- Tên miền.
 - Trạng thái: Đã xác thực eKYC.
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/c749e343-0565-417d-a87f-83cbe3a24119" />
 
@@ -114,7 +114,7 @@ Mã nguồn API
 - Trạng thái Tunnel: Healthy.
   <img width="1553" height="883" alt="image" src="https://github.com/user-attachments/assets/92b580c2-4cbc-4154-9411-b537de9bdc84" />
 
-- Public Hostname: `https://hangnga23.io.vn`
+- Public Hostname: `https://tienminh512.io.vn`
 
 
 ### 2. Trả lời câu hỏi lý thuyết
